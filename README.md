@@ -1,4 +1,5 @@
 # AI Podcast Clipper Backend
+LIVE APP: https://podcast-moments.vercel.app/
 
 Backend service for turning long-form podcast videos into short vertical clips. The app runs on Modal with a GPU, downloads a source video from S3, transcribes it, asks Gemini to identify interesting moments, reframes the video around the active speaker, optionally adds subtitles, and uploads the finished clip back to S3.
 
